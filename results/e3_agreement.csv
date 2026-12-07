@@ -1,0 +1,4 @@
+prompt,top1_agreement,identical_generations,top5_overlap_final,logit_cosine_final
+0,1.0,True,0.8,0.9992983588491161
+1,0.0,False,1.0,0.9958042714282426
+2,1.0,True,0.8,0.9993259679751016

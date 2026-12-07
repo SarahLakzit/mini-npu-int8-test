@@ -1,0 +1,5 @@
+Model: HuggingFaceTB/SmolLM-135M
+Weights: https://huggingface.co/HuggingFaceTB/SmolLM-135M/resolve/main/model.safetensors
+Config:  https://huggingface.co/HuggingFaceTB/SmolLM-135M/resolve/main/config.json
+Command: python3 -m int8test.run_experiments
+Seeds:   E2 seed=1234, E3 seed=7 (fixed in int8test/run_experiments.py)

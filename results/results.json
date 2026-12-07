@@ -1,0 +1,12 @@
+{
+  "model": "HuggingFaceTB/SmolLM-135M",
+  "model_file_sha256_note": "see results/reproduce.txt for download URL",
+  "quantization": "per-output-channel symmetric INT8, weights only, activations FP32",
+  "e1_mean_rel_weight_error": 0.008300368780099012,
+  "e1_max_rel_weight_error": 0.01818431385063497,
+  "e2_mean_output_cosine": 0.9999568739064179,
+  "e2_min_output_cosine": 0.999757059129927,
+  "e3_mean_top1_agreement": 0.6666666666666666,
+  "e3_identical_generations": 2,
+  "e3_prompts": 3
+}
