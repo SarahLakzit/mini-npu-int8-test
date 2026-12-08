@@ -1,5 +1,10 @@
 # Project 6 — mini-npu-int8-test
 
+## 🎬 Demo Video
+
+▶ **Watch the 1-minute video intro (Chinese narration):** [YouTube — How much accuracy does INT8 really cost? Measured, not guessed | INT8 quantization experiment](https://youtu.be/cinj29BhVJ4)
+
+
 **Does INT8 — the number format the Mini-NPU chip actually computes in —
 keep a real AI model's answers accurate? Measured, not assumed.**
 
